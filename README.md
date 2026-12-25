@@ -24,6 +24,12 @@
 - Linux
 - Computer Networks
 - Cybersecurity Fundamentals
+<h3 align="left">🛠️ Technologies & Tools</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,linux,git,github,vscode" />
+</p>
+
 
 ### 🎯 Goals
 
