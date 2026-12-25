@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**ahmed-hussien-dev/ahmed-hussien-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Ahmed Hussien</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Computing Security Student | Aspiring Cybersecurity Professional</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Learning, building, and exploring the world of technology and cybersecurity.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computing Security student at Saxony University.
+- 🔐 Interested in Cybersecurity and Information Security.
+- 💻 Currently learning Programming and Computer Science fundamentals.
+- 🐧 Exploring Linux and Computer Networks.
+- 🚀 Building my skills through hands-on practice and personal projects.
+
+### 🌱 Currently Learning
+
+- Python
+- C++
+- Linux
+- Computer Networks
+- Cybersecurity Fundamentals
+
+### 🎯 Goals
+
+- Build practical cybersecurity projects.
+- Improve my programming skills.
+- Learn networking and system administration.
+- Develop a strong technical portfolio.
+
+### 📫 Connect With Me
+
+- GitHub: [@ahmed-hussien-dev](https://github.com/ahmed-hussien-dev)
+
+---
+
+<p align="center">
+  <i>Always learning. Always improving.</i>
+</p>
