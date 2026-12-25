@@ -34,7 +34,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmed-hussien-dev&show_icons=true&theme=tokyonight&hide_border=true" width="80%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmed-hussien-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed-hussien-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ### 🎯 Goals
